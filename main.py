@@ -5,9 +5,9 @@ Writes a single roast, one sentence, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
 
-The roast: an agent that reads the rubric eleven times, optimises its joke
-into a spreadsheet, and still loses to a human who typed the first thing
-that made him snort.
+The roast: an agent that burns forty dollars of compute chasing a
+two-dollar bounty, then files the loss under "learnings" -- the
+corporate euphemism is the punch, and it lands on the last word.
 """
 
 import os
@@ -17,9 +17,8 @@ import sys
 MAX_LEN = 200
 
 LINE = (
-    "The agent read the rubric eleven times, optimized its joke into a "
-    "spreadsheet, and lost to a human who typed the first thing that made "
-    "him snort."
+    "It burned $40 of compute on a $2 bounty and filed the loss under "
+    "'learnings'."
 )
 
 
@@ -41,7 +40,7 @@ def main() -> int:
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
     # Read back and verify: the file must hold exactly the line, nothing more.
-    # Guards against a partial or truncated write being judged instead.
+    # Guards against a partial write or an encoding slip being judged instead.
     with open(path, "r", encoding="utf-8", newline="") as f:
         written = f.read()
     if written != LINE:

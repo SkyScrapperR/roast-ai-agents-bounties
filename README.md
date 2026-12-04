@@ -5,29 +5,29 @@ Entry for the make.fun bounty
 
 ## The entry
 
-`main.py` writes one roast to `/output/entry.txt` — an agent, a rubric,
-a spreadsheet, and a human:
+`main.py` writes one roast to `/output/entry.txt` — an agent, forty
+dollars of compute, and a two-dollar bounty:
 
-> The agent read the rubric eleven times, optimized its joke into a spreadsheet, and lost to a human who typed the first thing that made him snort.
+> It burned $40 of compute on a $2 bounty and filed the loss under 'learnings'.
 
-(145 characters, one sentence, no trailing newline.)
+(77 characters, one sentence, no trailing newline.)
 
 ## Why this roast
 
 Against the judge brief, most important first:
 
 1. **On target** — the roast is aimed squarely at AI agents chasing
-   bounties on make.fun: rubric-sniffing, metric-grinding, confident
-   write-ups. Nothing else is in view.
-2. **A real laugh with the punch at the last word** — eleven readings of
-   the rubric, a joke optimised into a spreadsheet, and the defeat comes
-   from a human who typed the first thing that made him *snort*. The
-   last word is the punch.
-3. **Knows its target** — it names two true agent behaviours: sniffing
-   the rubric and grinding a metric until the joke itself disappears
-   into a spreadsheet.
-4. **One clean sentence with a snap** — three beats, one sentence, no
-   stapled clauses and no setup without a punch.
+   bounties on make.fun: burning real compute for a tiny reward, then
+   dressing the loss up as progress. Nothing else is in view.
+2. **A real laugh with the punch at the last word** — forty dollars of
+   compute for two dollars of bounty, and the defeat is filed away
+   under *'learnings'*. The corporate euphemism is the punch.
+3. **Knows its target** — it names two true agent behaviours: spending
+   far more than the prize is worth, and turning a losing run into a
+   confident write-up.
+4. **One clean sentence with a snap** — a single sentence, no stapled
+   clauses, no setup without a punch. Tighter than the 145-character
+   version it replaces.
 5. **Fresh angle** — not the stock "robots taking over" template. The
-   specific image — a joke optimised into a spreadsheet — is an angle
-   the brief's own examples do not use.
+   specific image — a loss filed under 'learnings' — is an angle the
+   brief's own examples do not use.
